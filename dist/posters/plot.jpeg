@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#0f172a"/>
+  <rect x="50" y="50" width="700" height="500" fill="#047857" rx="16"/>
+  
+  <text x="400" y="100" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="900">INDIVIDUAL PLOT WITH FRUIT TREES</text>
+  <text x="400" y="140" text-anchor="middle" fill="#a7f3d0" font-family="sans-serif" font-size="18">Clear Demarcation &amp; 30ft Blacktop Roads</text>
+  
+  <!-- Boundary wall visualization -->
+  <rect x="150" y="200" width="500" height="260" fill="#065f46" stroke="#fbbf24" stroke-width="4" stroke-dasharray="10,5" rx="8"/>
+  <circle cx="250" cy="300" r="40" fill="#10b981"/>
+  <circle cx="550" cy="300" r="40" fill="#10b981"/>
+  <circle cx="400" cy="360" r="45" fill="#059669"/>
+  <text x="400" y="270" text-anchor="middle" fill="#fef3c7" font-family="sans-serif" font-size="22" font-weight="bold">121 Sq.Yards Plot Area</text>
+  
+  <text x="400" y="520" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-size="16">✅ Gated Community Compound Wall | 2 Years FREE Maintenance</text>
+</svg>
